@@ -1,0 +1,187 @@
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+header button{
+    background-color: #009FF5B5;
+    border-radius: 25px;
+    border: none;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600;
+    width: 243px;
+    height: 50px;
+    box-shadow: 0px 5px 5px white;
+}
+
+header h4,h3{
+    color: white;
+}
+main h1{
+    display: flex;
+  
+    width: 604px;
+    height: 103px;
+    background-color: #FFC611;
+border: 15px solid gray;
+border-radius: 55px;
+margin: 200px 400px;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+.box{
+    background-color: #1F1F1F;
+    width: 361px;
+    height: 420px;
+    text-align: center;
+    color: white;
+ box-shadow: 8px 7px 20px 0px #FFFFFF;
+;
+}
+
+.box img{
+    width: 100%;
+}
+
+.simple{
+    display: flex;
+    justify-content:space-around
+}
+
+.bg{
+    background-image: url(./image\ 1.png );
+
+}
+
+
+h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+   text-shadow: 5px 5px 4px #FFC200;
+   font-weight: 600;
+   font-size: xx-large
+}
+
+
+
+
+
+section{
+    background-color: #000000;
+}
+
+.card{
+    display: flex;
+    color: white;
+    font-weight: 600;
+    font-size: 27px;
+    align-items: center;
+    justify-content: center;
+    
+}
+p{
+    width: 663px;
+}
+
+.card2{margin: auto;}
+
+.card2 button{
+    background-color: #535353;
+    color: white;
+    width: 278px;
+    height: 61px;
+    font-size: 27px;
+    font-weight: 700;
+box-shadow: 0px 7px 12.8px 0px #FFFFFF;
+border: none;
+
+}
+
+section h1{
+    display: flex;
+    color: #5A5555;
+    margin-left: 550px;
+    font-size: 64px;
+    font-weight: 600;
+   text-shadow: 4px 4px 4px 3px white;
+
+}
+
+body{
+    background-color: #000000;
+}
+
+.card3 p{
+    display: flex;
+    text-align: start;
+    justify-content: start;
+    margin-right: 850px;
+}
+
+.card3 button{
+color: black;
+background-color: #FFC200;
+font-weight: 700;
+font-size: 27px;
+width: 278px;
+height: 61px;
+box-shadow: 0px 7px 12.8px 0px #FFFFFF;
+border: none;
+}
+
+
+
+.card3 img{
+
+margin-left: 500px;
+   
+}
+
+
+
+footer{
+    background-color: #FFC611;
+}
+nav{
+    display: flex;
+justify-content: end;
+}
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
